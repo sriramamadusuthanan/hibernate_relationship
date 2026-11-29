@@ -1,4 +1,4 @@
-package com.entities;
+package com.entities.OnetoOne;
 
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;

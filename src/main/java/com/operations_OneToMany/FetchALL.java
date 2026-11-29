@@ -1,4 +1,4 @@
-package com.operations;
+package com.operations_OneToMany;
 
 import java.util.List;
 
@@ -7,7 +7,7 @@ import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.cfg.Configuration;
 
-import com.entities.Employees;
+import com.entities.OnetoOne.Employees;
 
 public class FetchALL {
 

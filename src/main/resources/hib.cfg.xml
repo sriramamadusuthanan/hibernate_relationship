@@ -16,11 +16,18 @@
         <property name="show_sql">true</property>
 
         <!-- Drop and re-create the database schema on startup -->
-        <property name="hbm2ddl.auto">update</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
 
         <!-- Mention  hib cfg xml file -->
+<!-- this is form enmployee and address one to one relationship --> 
+<!-- 
 <mapping class ="com.entities.Employees"/>
 <mapping class ="com.entities.Address"/>
+ --> 
+
+<!-- this is form enmployee and address one to Many relationship --> 
+<mapping class ="com.entities.OnetoMany.Questions"/>
+<mapping class ="com.entities.OnetoMany.Answer"/>
     </session-factory>
 
 </hibernate-configuration>

@@ -1,4 +1,4 @@
-package com.operations;
+package com.operations_OneToOne;
 
 import java.io.Serializable;
 import java.util.Scanner;
@@ -8,8 +8,8 @@ import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;
 import org.hibernate.cfg.Configuration;
 
-import com.entities.Address;
-import com.entities.Employees;
+import com.entities.OnetoOne.Address;
+import com.entities.OnetoOne.Employees;
 
 public class AddEmployee {
 	public static void main(String[] args) {
